@@ -55,3 +55,6 @@ Some notes:
 
 - Because people have their own way to describe things, the way we help outreach members keep track of who can help with what should be as free-form as possible, allowing them to search contacts through the notes they have taken about them with their own words.
 
+## Scenarios
+
+Scenarios are listed [here](scenarios)
