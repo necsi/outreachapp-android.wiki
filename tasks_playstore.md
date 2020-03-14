@@ -1,0 +1,5 @@
+- Barebone Play Store page created *DONE*
+- Creation of the Internal Test Group *DONE*
+- Publishing of the Early Alpha *DONE*
+- Adding base screenshots and completing the basic Page for releasing
+- Improving the graphics
